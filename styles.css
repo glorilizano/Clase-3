@@ -1,0 +1,30 @@
+:root {
+    --color-primario: teal;
+    --color-secundario: black;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    height: 100vh;
+    background: #212363;
+    background: linear-gradient(96deg, rgba(33, 35, 99, 1) 0%, rgba(136, 54, 168, 1) 50%, rgba(224, 43, 106, 1) 100%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Inter", sans-serif;
+    color: var(--color-secundario);
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline wavy 3px violet;
+}
+
+p {
+    font-size: medium;
+    font-style: italic;
+    font-weight: 400;
+    text-transform: lowercase;
+    text-align: justify;
+    text-indent: 30px;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
